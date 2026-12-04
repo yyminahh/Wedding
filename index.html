@@ -8,25 +8,25 @@
 :root{--bg:#fbf6f3;--fg:#2b2220;--cd:#fff;--mu:#8a7a74;--ac:#c0414b;--bd:#e8dcd6;box-sizing:border-box}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c1716;--fg:#f1e8e4;--cd:#2a2321;--mu:#a8978f;--ac:#e0646d;--bd:#40352f;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#1c1716;--fg:#f1e8e4;--cd:#2a2321;--mu:#a8978f;--ac:#e0646d;--bd:#40352f;color-scheme:dark}
-body{margin:0;background:var(--bg);color:var(--fg);font:19px/1.65 system-ui,"PingFang TC","Noto Sans TC",sans-serif}
-.w{max-width:600px;margin:auto;padding:14px 10px}
-h1{font-size:23px;margin:4px 0}.mu{color:var(--mu);font-size:15px}
-.bar{height:7px;background:var(--bd);border-radius:4px;margin:12px 0}.bar i{display:block;height:100%;background:var(--ac);border-radius:4px}
-.c{background:var(--cd);border:1px solid var(--bd);border-radius:16px;padding:16px 14px}
-.sec{color:var(--ac);font-size:15px;font-weight:600}
-h2{font-size:21px;margin:6px 0 12px;line-height:1.45}
-.o{display:block;width:100%;text-align:left;font:inherit;color:inherit;background:var(--cd);border:1.5px solid var(--bd);border-radius:12px;padding:14px 14px;margin:9px 0}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.55 system-ui,"PingFang TC","Noto Sans TC",sans-serif}
+.w{max-width:560px;margin:auto;padding:12px 14px}
+h1{font-size:21px;margin:2px 0}.mu{color:var(--mu);font-size:14px;line-height:1.45}
+.bar{height:6px;background:var(--bd);border-radius:3px;margin:9px 0}.bar i{display:block;height:100%;background:var(--ac);border-radius:3px}
+.c{background:var(--cd);border:1px solid var(--bd);border-radius:16px;padding:14px 16px}
+.sec{color:var(--ac);font-size:14px;font-weight:600}
+h2{font-size:19px;margin:4px 0 10px;line-height:1.4}
+.o{display:block;width:100%;text-align:left;font:inherit;color:inherit;background:var(--cd);border:1.5px solid var(--bd);border-radius:12px;padding:11px 14px;margin:7px 0}
 .o.on{background:var(--ac);border-color:var(--ac);color:#fff}
-input,textarea{width:100%;box-sizing:border-box;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:12px;margin-top:8px}
-ul{padding-left:20px;margin:8px 0}details{margin:0 0 12px;border:1px dashed var(--ac);border-radius:12px;padding:10px 12px}summary{color:var(--ac);font-weight:600}
-.n{display:flex;gap:10px;margin-top:16px}.n button{flex:1;font:inherit;font-weight:600;padding:14px;border-radius:12px;border:1.5px solid var(--ac);background:none;color:var(--ac)}
+input,textarea{width:100%;box-sizing:border-box;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:10px 12px;margin-top:8px}
+ul{padding-left:20px;margin:6px 0}details{margin:0 0 10px;border:1px dashed var(--ac);border-radius:12px;padding:7px 12px}summary{color:var(--ac);font-weight:600}
+.n{display:flex;gap:10px;margin-top:12px}.n button{flex:1;font:inherit;font-weight:600;padding:12px;border-radius:12px;border:1.5px solid var(--ac);background:none;color:var(--ac)}
 .n .p{background:var(--ac);color:#fff}.n button:disabled{opacity:.35}
-.jp{margin:0 0 12px}
-.jb{font:inherit;font-size:15px;padding:8px 12px;border-radius:10px;border:1px solid var(--bd);background:var(--cd);color:var(--ac)}
-.jl{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-.jl button{font:inherit;font-size:15px;padding:7px 13px;border-radius:999px;border:1px solid var(--bd);background:var(--cd);color:inherit}
+.jp{margin:0 0 8px}
+.jb{font:inherit;font-size:14px;padding:6px 11px;border-radius:10px;border:1px solid var(--bd);background:var(--cd);color:var(--ac)}
+.jl{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.jl button{font:inherit;font-size:14px;padding:5px 12px;border-radius:999px;border:1px solid var(--bd);background:var(--cd);color:inherit}
 .jl button.on{background:var(--ac);border-color:var(--ac);color:#fff}
-.inf{margin:0 0 12px}
+.inf{margin:0 0 10px}
 </style>
 </head>
 <body>
@@ -74,47 +74,47 @@ const cer=(L,p,sec,w)=>L.map((x,i)=>T(p+i,sec,x.n,OP,{g:x.g,k:x.n,r:x.r==='B'?0:
 const Y=a=>role()==='M'||ND(a.gE);
 const gE=a=>role()==='M'||ND(a.gE);
 const gW=a=>ND(role()==='M'?a.gWM:a.gWF);
-const WHO3=['由男方決定','由女方決定','新人決定'];
-const GOPT=['需要，往下逐項回答','不需要，端看對方的意思','交給新人決定，不特別要求'];
+const WHO3=['由男方決定','由女方決定','新人決定','其他'];
+const GOPT=['需要，往下逐項回答','不需要，端看對方的意思','交給新人決定，不特別要求','其他'];
 const S=[
 T('who','開始','請問您是哪一方的家長？',['男方家長','女方家長']),
 T('nm','開始','怎麼稱呼您？（選填）',0,{t:1}),
 T('num','提親當日','提親當天，貴方預計到場人數與名單？',0,{t:1}),
-T('lunch','提親當日','提親當天是否共同用午餐？',['是，共同用午餐','否，男方午餐前離開']),
+T('lunch','提親當日','提親當天是否共同用午餐？',['是，共同用午餐','否，男方午餐前離開','其他']),
 T('iE','訂婚儀式','男方負責的訂婚儀式',0,{r:'M',info:'訂婚儀式是否舉行，由女方家長表達意見。以下請就男方負責的部分回答；若最終不舉行訂婚儀式，這些題目將不適用。',pv:pvf(D1,'M')}),
 T('gE','訂婚儀式','是否需要訂婚儀式？（會影響後面哪些題目）',GOPT,{r:'F',pv:pvf(D1,'F')}),
 ...cer(D1,'e','訂婚儀式',gE),
 T('gWM','結婚儀式','男方家的結婚儀式（出發、進門、祭祖、食新娘茶）是否需要？（會影響後面哪些題目）',GOPT,{r:'M',pv:pvf(D2,'M')}),
 T('gWF','結婚儀式','女方家的結婚儀式（迎娶、拜別、上禮車）是否需要？（會影響後面哪些題目）',GOPT,{r:'F',pv:pvf(D2,'F')}),
 ...cer(D2,'w','結婚儀式',gW),
-T('same','日期安排','訂婚與結婚的時間安排？',['定結同日','定結分開','新人決定'],{w:Y}),
-T('hotel','日期安排','定結同日時，文定／迎娶地點？',['可在飯店','需在本家'],{w:a=>Y(a)&&a.same==='定結同日'}),
-T('dsplit','日期安排','訂婚、迎娶（含祭祖）、登記、婚宴，這幾個日子可以安排在不同天嗎？',['可以，各自挑適合的日子','迎娶與婚宴同日，登記另挑日子','希望盡量同一天','交給新人與師傅決定']),
-T('dcalc','日期安排','這幾個日子中，哪些希望請師傅擇日、合時辰？（可複選）',['訂婚','迎娶（含祭祖）','登記','婚宴','不特別要求，依師傅建議'],{m:1}),
+T('same','日期安排','訂婚與結婚的時間安排？',['定結同日','定結分開','新人決定','其他'],{w:Y}),
+T('hotel','日期安排','定結同日時，文定／迎娶地點？',['可在飯店','需在本家','其他'],{w:a=>Y(a)&&a.same==='定結同日'}),
+T('dsplit','日期安排','訂婚、迎娶（含祭祖）、登記、婚宴，這幾個日子可以安排在不同天嗎？',['可以，各自挑適合的日子','迎娶與婚宴同日，登記另挑日子','希望盡量同一天','交給新人與師傅決定','其他']),
+T('dcalc','日期安排','這幾個日子中，哪些希望請師傅擇日、合時辰？（可複選）',['訂婚','迎娶（含祭祖）','登記','婚宴','不特別要求，依師傅建議','其他'],{m:1}),
 T('ed','日期安排','訂婚日期由誰決定？（預估月份可在下方補充）',WHO3,{w:a=>Y(a)&&a.same!=='定結同日'}),
 T('md','日期安排','迎娶（結婚）日期由誰決定？（希望的日期可補充）',WHO3),
 T('rd','日期安排','登記日期由誰決定？',WHO3),
-T('bd','日期安排','婚宴日期由誰決定？',['由男方決定','由女方決定','雙方共同決定','新人決定']),
+T('bd','日期安排','婚宴日期由誰決定？',['由男方決定','由女方決定','雙方共同決定','新人決定','其他']),
 T('dd','合日課','日課（訂婚、結婚）由誰決定？',WHO3),
-T('fu','合日課','男方擇定日課後，女方是否需要覆日？',['需要覆日','不需要覆日'],{r:'F'}),
-T('g12','禮俗','訂婚禮數？',['準備 6 禮','準備 12 禮','以現金紅包替代'],{w:Y,qm:'貴方預計準備哪種訂婚禮數？',qf:'貴方希望男方準備哪種訂婚禮數？'}),
-T('gold','禮俗','貴方的金飾怎麼處理？（可複選）',['買新金','借舊金','向銀樓租','用其他代替'],{m:1,w:Y}),
+T('fu','合日課','男方擇定日課後，女方是否需要覆日？',['需要覆日','不需要覆日','其他'],{r:'F'}),
+T('g12','禮俗','訂婚禮數？',['準備 6 禮','準備 12 禮','以現金紅包替代','其他'],{w:Y,qm:'貴方預計準備哪種訂婚禮數？',qf:'貴方希望男方準備哪種訂婚禮數？'}),
+T('gold','禮俗','貴方的金飾怎麼處理？（可複選）',['買新金','借舊金','向銀樓租','用其他代替','其他'],{m:1,w:Y}),
 T('car','禮俗','男方禮車預計幾輛？（需為雙數）',0,{t:1,r:'M'}),
-T('ef','宴客','訂婚是否宴客？（桌數可補充）',['宴客','不宴客，結婚補請'],{w:a=>Y(a)&&a.same!=='定結同日'}),
-T('ew','宴客','婚宴場地、桌數等安排由誰決定？',['由男方決定','由女方決定','雙方共同']),
-T('ven','宴客','婚宴場地？（可複選，屬意餐廳可補充）',['飯店','餐廳／婚宴會館','流水席'],{m:1}),
-T('tm','宴客','婚宴時間？',['午宴','晚宴']),
-T('fm','宴客','婚宴形式？',['中式桌菜喜宴','戶外儀式＋中式桌菜','戶外儀式＋自助餐']),
+T('ef','宴客','訂婚是否宴客？（桌數可補充）',['宴客','不宴客，結婚補請','其他'],{w:a=>Y(a)&&a.same!=='定結同日'}),
+T('ew','宴客','婚宴場地、桌數等安排由誰決定？',['由男方決定','由女方決定','雙方共同','其他']),
+T('ven','宴客','婚宴場地？（可複選，屬意餐廳可補充）',['飯店','餐廳／婚宴會館','流水席','其他'],{m:1}),
+T('tm','宴客','婚宴時間？',['午宴','晚宴','其他']),
+T('fm','宴客','婚宴形式？',['中式桌菜喜宴','戶外儀式＋中式桌菜','戶外儀式＋自助餐','其他']),
 T('tb','宴客','婚宴預計桌數？（請填貴方的桌數）',0,{t:1}),
 T('top','宴客','貴方的主桌長輩名單、是否邀請證婚人？',0,{t:1}),
 T('bigM','聘金','大聘：男方預計準備的金額？',0,{t:1,r:'M'}),
-T('big','聘金','大聘：女方如何處理？（希望金額請補充）',['女方退回','女方收下','省略'],{r:'F'}),
+T('big','聘金','大聘：女方如何處理？（希望金額請補充）',['女方退回','女方收下','省略','其他'],{r:'F'}),
 T('sm','聘金','小聘：希望金額？（餅錢、禮俗各多少）',0,{t:1,qm:'小聘：預計準備的金額？（餅錢、禮俗各多少）'}),
-T('sf','聘金','小聘流向？',['給新人','女方收下'],{r:'F'}),
-T('dw','聘金','嫁妝？（可複選）',['提供現金','提供傢俱／家電'],{m:1,r:'F'}),
-T('ck','喜餅','喜餅規格？',['全中式','全西式','中西各自統計']),
+T('sf','聘金','小聘流向？',['給新人','女方收下','其他'],{r:'F'}),
+T('dw','聘金','嫁妝？（可複選）',['提供現金','提供傢俱／家電','其他'],{m:1,r:'F'}),
+T('ck','喜餅','喜餅規格？',['全中式','全西式','中西各自統計','其他']),
 T('cn','喜餅','貴方預計需要的喜餅與回餅盒數？（中式、西式各幾盒）',0,{t:1}),
-T('cp','喜餅','喜餅金額如何負擔？',['實支實付','小聘含餅錢','固定金額，不足女方自行支出']),
+T('cp','喜餅','喜餅金額如何負擔？',['實支實付','小聘含餅錢','固定金額，不足女方自行支出','其他']),
 T('oth','其他','還有其他想法或問題嗎？',0,{t:1})];
 const H={same:'定結同日：訂婚與結婚排在同一天完成，流程較簡化；分開則各自擇日。',hotel:'文定就是訂婚儀式。傳統在女方本家舉行，近年也有直接在飯店進行。',
 dsplit:'這四個日子各有不同：訂婚（文定儀式）、迎娶（男方迎娶新娘，並祭拜祖先）、登記（到戶政事務所辦理結婚登記，是法律上的結婚日）、婚宴（宴請親友）。傳統上訂婚與迎娶最講究日子與時辰；登記與婚宴則較有彈性，可以分開安排。',
